@@ -1,0 +1,1 @@
+- [Check aspect ratio & size when upload image](https://github.com/taroooth/rails-playground/tree/check-aspect-ratio-and-size-when-upload-image)
